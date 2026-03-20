@@ -1,0 +1,26 @@
+<input type="text" id="search">
+<div class="container">
+    <h1>One</h1>
+    <h1>Two</h1>
+    <h1>Three</h1>
+    <h1>Four</h1>
+    <h1>Five</h1>
+    <h1>Six</h1>
+    <h1>Seven</h1>
+    <h1>Eight</h1>
+    <h1>Nine</h1>
+    <h1>Ten</h1>
+</div>
+
+<script>
+    var search = document.getElementById("search")
+    var container = document.querySelector(".container")
+    var h1List = document.querySelectorAll("h1")
+
+    console.log(h1List);
+
+    search.addEventListener("keyup",function(){
+        var enteredValue = event.target.value
+        console.log(enteredValue);
+    })
+</script>

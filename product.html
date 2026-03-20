@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <!-- Tailwind CSS CDN link -->
+     <link href="./src/output.css" rel="stylesheet">
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- Responsive navbar -->
+     <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10">
+        <h1 class="text-2xl">Greeden</h1>
+
+        <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 md:hidden">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+         </svg>
+
+
+
+        <ul class="flex gap-5 text-gray-600 hidden md:flex">
+            <li>
+                <a class="hover:underline hover:text-black" href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="product.html">Products</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+            </li>
+        </ul>
+     </nav>
+
+     <!-- Side navbar -->
+    <section id="sidenav" class="bg-green-100 fixed z-20 top-0 transition-all duration-1000" style="width: 50%; height: 100vh; right: -50%;">
+        <div class="text-right p-5">
+            <p id="closenav" class="inline cursor-pointer">X</p>
+        </div>
+        <ul class="flex flex-col gap-10 items-center text-gray-600">
+            <li>
+                <a class="hover:underline hover:text-black" href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="product.html">Products</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+            </li>
+        </ul>
+    </section>
+
+      <!-- Products -->
+        <section class="p-4 text-center">
+            <h1 class="text-3xl font-bold m-10 text-center">Our Products</h1>
+            <input id="search" type="text" placeholder="Search for a products..." class="border border-grey p-2 m-3" style="width: 80%;"/>
+
+            <div id="product-container" class="grid grid-cols-2 md:grid-cols-4 mt-5 gap-5">
+                <div>
+                    <img src="./Images/bestseller_1.png" class="inline hover:shadow-xl transform hover:-translate-y-2"/>
+                    <h1>Rose Plant</h1>
+                    <h1>$20</h1>
+                </div>
+
+                <div>
+                    <img src="./Images/bestseller_2.png" class="inline hover:shadow-xl transform hover:-translate-y-2"/>
+                    <h1>Lily Plant</h1>
+                    <h1>$20</h1>
+                </div>
+
+                <div>
+                    <img src="./Images/bestseller_3.png" class="inline hover:shadow-xl transform hover:-translate-y-2"/>
+                    <h1>Hibiscus Rose</h1>
+                    <h1>$20</h1>
+                </div>
+
+                <div>
+                    <img src="./Images/bestseller_4.png" class="inline hover:shadow-xl transform hover:-translate-y-2"/>
+                    <h1>New pet plant</h1>
+                    <h1>$20</h1>
+                </div>
+
+                <div>
+                    <img src="./Images/bestseller_1.png" class="inline hover:shadow-xl transform hover:-translate-y-2"/>
+                    <h1>Hibiscus Rose</h1>
+                    <h1>$20</h1>
+                </div>
+
+                <div>
+                    <img src="./Images/bestseller_2.png" class="inline hover:shadow-xl transform hover:-translate-y-2"/>
+                    <h1>Rose Plant</h1>
+                    <h1>$20</h1>
+                </div>
+
+                <div>
+                    <img src="./Images/bestseller_3.png" class="inline hover:shadow-xl transform hover:-translate-y-2"/>
+                    <h1>New pet plant</h1>
+                    <h1>$20</h1>
+                </div>
+
+                <div>
+                    <img src="./Images/bestseller_4.png" class="inline hover:shadow-xl transform hover:-translate-y-2"/>
+                    <h1>Lily Plant</h1>
+                    <h1>$20</h1>
+                </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+           <section class="bg-green-100 p-10 flex flex-col gap-5">
+                <h1 class="text-4xl font-bold">Greeden</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vitae sapiente quidem, consequatur excepturi culpa libero?</p>
+                <p>@ 2021 Greeday.com</p>
+           </section>
+    <script src="product.js"></script>
+</body>
+</html>
